@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "GoMove",
+    "slug": "gomove-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "gomove",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.gomove.fit",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.gomove.fit",
+      "edgeToEdgeEnabled": true
+    },
+    "extra": {
+      "apiBaseUrl": "http://localhost:3000/api/v1"
+    },
+    "androidStatusBar": {
+      "hidden": false,
+      "translucent": true,
+      "backgroundColor": "#00B87A",
+      "barStyle": "dark-content"
+    },
+    "androidNavigationBar": {
+      "visible": "sticky-immersive",
+      "backgroundColor": "#FFFFFF",
+      "barStyle": "dark-content"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
